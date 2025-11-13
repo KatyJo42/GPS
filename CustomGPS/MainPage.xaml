@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CustomGPS.MainPage" Title="Current Location">
+
+    <ScrollView>
+        <StackLayout
+            
+            Padding="30,30">
+            
+            <Label Text="Location" FontSize="Title" Padding="0,0,0,10" />
+            <Label x:Name="lblLon" Text="Lon: 1111111" FontSize="Large" Padding="25,0,0,0" />
+            <Label x:Name="lblLat" Text="Lat: 2222222" FontSize="Large" Padding="25,10,0,50" />
+            
+            
+            <Label Text="Address" FontSize="Title" Padding="0,0,0,10" />
+            <Label x:Name="lblAddress1" Text="1825 N Bluemound" FontSize="Large" Padding="25,0,0,0" />
+            <Label x:Name="lblAddress2"  Text="Appleton WI 54912" FontSize="Large" Padding="25,10,0,80" />
+            
+            <Button Text="Update Location" Clicked="UpdateLocation_OnClicked" />
+            
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
